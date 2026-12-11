@@ -1,0 +1,209 @@
+/* ===== إعدادات عامة ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #faf7f0;
+    color: #222222;
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===== الهيدر والتنقل ===== */
+header {
+    background-color: #1c1c1c;
+    padding: 10px;
+    text-align: center;
+}
+
+.logo {
+    color: #d4af37;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+/* ===== المحتوى ===== */
+main {
+    padding: 15px;
+}
+
+section {
+    margin-bottom: 25px;
+}
+
+h1,
+h2,
+h3 {
+    color: #8a6d0b;
+}
+
+.hero {
+    text-align: center;
+}
+
+/* ===== المنتجات ===== */
+.products article {
+    background-color: #ffffff;
+    border: 1px solid #d4af37;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* ===== المعرض ===== */
+.big {
+    display: block;
+    margin: 0 auto 10px auto;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.thumbs {
+    text-align: center;
+}
+
+.thumb {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border: 2px solid #d4af37;
+    margin: 3px;
+    cursor: pointer;
+}
+
+/* ===== الجدول ===== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid #d4af37;
+    padding: 8px;
+}
+
+th {
+    background-color: #d4af37;
+    color: #1c1c1c;
+}
+
+/* ===== النموذج ===== */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #888888;
+}
+
+button {
+    background-color: #1c1c1c;
+    color: #d4af37;
+    border: none;
+    padding: 10px 25px;
+    margin-top: 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8a6d0b;
+    color: #ffffff;
+}
+
+/* ===== الفوتر ===== */
+footer {
+    background-color: #1c1c1c;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+}
+
+/* ===== تصميم متجاوب =====
+   الأساس مكتوب للجوال (360px)، وهذه الـ media queries تكبّره للشاشات الأكبر */
+
+/* شاشة متوسطة: منتجات في عمودين */
+@media (min-width: 600px) {
+    .products {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .products article {
+        width: 48%;
+    }
+}
+
+/* سطح المكتب (1200px): منتجات في 4 أعمدة ومحتوى في الوسط */
+@media (min-width: 1200px) {
+    main {
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+
+    .products article {
+        width: 23%;
+    }
+
+   .thumb {
+       width: 120px;
+       height: 120px;
+   }
+}
+
+.products img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.hero img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+.hero img,
+.big {
+    width: 300px !important;
+    height: 300px !important;
+    object-fit: cover;
+}
+
+.products img {
+    width: 100% !important;
+    height: 200px !important;
+    object-fit: cover;
+}
+.shop {
+    display: block;
+    margin: 0 auto 15px auto;
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
