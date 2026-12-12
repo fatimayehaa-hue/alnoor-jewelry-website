@@ -1,81 +1,79 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مجوهرات النور - الرئيسية</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>مجوهرات النور - الرئيسية</title>
-        <link rel="stylesheet" href="css/style.css">
-    </head>
+  <header>
+    <p class="logo">مجوهرات النور</p>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">اتصل بنا</a>
+    </nav>
+  </header>
 
-    <body>
+  <main>
+    <section class="hero">
+      <h1>مجوهرات النور</h1>
+      <p>أجمل الذهب والفضة في مدينة الحلة</p>
+      <img src="images/hero.jpg" alt="مجموعة من المجوهرات الذهبية">
+    </section>
 
-        <header>
-            <p class="logo">مجوهرات النور</p>
-            <nav>
-                <a href="index.html">الرئيسية</a>
-                <a href="about.html">من نحن</a>
-                <a href="contact.html">اتصل بنا</a>
-            </nav>
-        </header>
+    <section>
+      <h2>خدماتنا</h2>
+      <ul>
+        <li>بيع الذهب والفضة</li>
+        <li>تصميم الخواتم حسب الطلب</li>
+        <li>تصليح وتنظيف المجوهرات</li>
+      </ul>
+    </section>
 
-        <main>
-            <section class="hero">
-                <h1>مجوهرات النور</h1>
-                <p>أجمل الذهب والفضة في مدينة الحلة</p>
-                <img src="images/hero.jpg" alt="مجموعة من المجوهرات الذهبية">
-            </section>
-
-            <section>
-                <h2>خدماتنا</h2>
-                <ul>
-                    <li>بيع الذهب والفضة</li>
-                    <li>تصميم الخواتم حسب الطلب</li>
-                    <li>تصليح وتنظيف المجوهرات</li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>منتجاتنا</h2>
-                <div class="products">
-                    <article>
-                        <img src="images/ring.jpg" alt="خاتم ذهب">
-                        <h3>خواتم</h3>
-                    </article>
-                    <article>
-                        <img src="images/necklace.jpg" alt="قلادة ذهب">
-                        <h3>قلائد</h3>
-                    </article>
-                    <article>
-                        <img src="images/bracelet.jpg" alt="سوار ذهب">
-                        <h3>أساور</h3>
-                    </article>
-                    <article>
-                        <img src="images/earrings.jpg" alt="أقراط ذهب">
-                        <h3>أقراط</h3>
-                    </article>
-                </div>
-            </section>
-
-            <section>
-                <h2>معرض الصور</h2>
-                <p>اضغط على صورة صغيرة لتظهر كبيرة:</p>
-                <img id="bigImage" class="big" src="images/ring.jpg" alt="خاتم ذهب">
-                <div class="thumbs">
-                    <img class="thumb" src="images/ring.jpg" alt="خاتم ذهب">
-                    <img class="thumb" src="images/necklace.jpg" alt="قلادة ذهب">
-                    <img class="thumb" src="images/bracelet.jpg" alt="سوار ذهب">
-                </div>
-            </section>
-        </main>
-
-        <footer>
-            <p>مجوهرات النور - الحلة، بابل، العراق</p>
-            <p>جميع الحقوق محفوظة 2026</p>
-        </footer>
-
-        <script src="js/script.js"></script>
+    <section>
+      <h2>منتجاتنا</h2>
+      <div class="products">
+        <article>
+          <img src="images/ring.jpg" alt="خاتم ذهب">
+          <h3>خواتم</h3>
+        </article>
+        <article>
+          <img src="images/necklace.jpg" alt="قلادة ذهب">
+          <h3>قلائد</h3>
+        </article>
+        <article>
+          <img src="images/bracelet.jpg" alt="سوار ذهب">
+          <h3>أساور</h3>
+        </article>
+        <article>
+          <img src="images/earrings.jpg" alt="أقراط ذهب">
+          <h3>أقراط</h3>
+        </article>
         
-    </body>
+          
+      </div>
+    </section>
 
+    <section class="gallery">
+      <h2>معرض الصور</h2>
+      <p>اضغط على صورة صغيرة لتظهر كبيرة:</p>
+      <img id="bigImage" class="big" src="images/ring.jpg" alt="خاتم ذهب">
+      <div>
+        <img class="thumb" src="images/ring.jpg" alt="خاتم ذهب" onclick="showImage('images/ring.jpg', 'خاتم ذهب');">
+        <img class="thumb" src="images/necklace.jpg" alt="قلادة ذهب" onclick="showImage('images/necklace.jpg', 'قلادة ذهب');">
+        <img class="thumb" src="images/bracelet.jpg" alt="سوار ذهب" onclick="showImage('images/bracelet.jpg', 'سوار ذهب');">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>مجوهرات النور - الحلة، بابل، العراق</p>
+    <p>جميع الحقوق محفوظة 2026</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
 </html>
