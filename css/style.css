@@ -55,7 +55,7 @@ h3 {
 
 .hero img,
 .shop,
-.products img,
+
 .big {
     width: 250px;
     height: 250px;
@@ -74,6 +74,21 @@ h3 {
     padding: 10px;
     margin-bottom: 10px;
     text-align: center;
+}
+.card-images {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.card-images img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    
+    border: 2px solid #d4af37;
 }
 
 table {
@@ -162,8 +177,5 @@ footer {
         height: 350px;
     }
 
-    .products img {
-        width: 200px;
-        height: 200px;
-    }
+    
 }
